@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding:0; 
+    box-sizing: border-box;
+}
+
+body{
+    padding:10px;
+    background-color: #f3e7d1;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+.searchSec{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#booksearch {
+    width: 50%;
+    padding: 5px 8px;
+    font-size: 0.7em;
+}
+
+#searchbtn{
+    padding: 5px 8px;
+    font-size: 0.8em;
+}
+
+
+
+.tagstyle{
+    font-size: 0.8em;
+    list-style: none;
+    display: inline-block;
+    border: 1px solid grey;
+    padding: 5px;
+    border-radius: 15px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+
+.bookSec , .displaySearch {
+    display: grid;
+    grid-template-columns: repeat( 2, 1fr);
+    gap:10px;
+}
+
+.constyle {
+    border:1px solid grey; 
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+    padding:10px;
+    border-radius: 10px;
+    background-color: #F5CFE9;
+    gap:5px;
+}
+
+.imgStyle{
+    width: 100%;
+    height: 150px;
+    background-color: brown;
+}
+.booktext {
+    text-decoration: none;
+    font-size: 0.85em;
+}
+
+
+.tagC{
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 30px;
+}
+
+
+
+
+
+@media screen and (min-width: 400px ){
+    body{
+        padding:20px;
+    }
+    .bookSec , .displaySearch{
+        grid-template-columns: repeat( 3, 1fr);
+    }
+
+}
+
+
+@media screen and (min-width: 1023px){
+    body{
+        padding:30px;
+    }
+    .bookSec , .displaySearch{
+        grid-template-columns: repeat(6,1fr);
+    }
+
+    .booktext{
+        font-size: 1em;
+    }
+}
